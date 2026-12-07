@@ -7164,6 +7164,43 @@
                 "position": 8
               }
             ]
+          },
+          {
+            "date": "2026-12-06",
+            "players": [
+              {
+                "member_id": [
+                  "173"
+                ],
+                "win": 3,
+                "defeat": 0,
+                "position": 1
+              },
+              {
+                "member_id": [
+                  "85"
+                ],
+                "win": 2,
+                "defeat": 1,
+                "position": 2
+              },
+              {
+                "member_id": [
+                  "111"
+                ],
+                "win": 1,
+                "defeat": 2,
+                "position": 3
+              },
+              {
+                "member_id": [
+                  "48"
+                ],
+                "win": 0,
+                "defeat": 3,
+                "position": 4
+              }
+            ]
           }
         ]
       }
